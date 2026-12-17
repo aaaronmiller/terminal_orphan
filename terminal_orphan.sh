@@ -10,7 +10,7 @@
 
 # Enhanced Dev Server Killer - SAFE & FEATURED EDITION
 # Catches dev processes with SAFE pattern matching (won't kill system processes!)
-# Version: 2.8.0 (Fixed critical pattern bugs, optimized speed, added safety checks)
+# Version: 3.0.0 (2.8.0 fixed critical pattern bugs, optimized speed, added safety checks)
 
 set -o pipefail
 
